@@ -40,7 +40,6 @@
 | **microsoft/vscode-python-debugger** | [Fix legacy resolver dropping .exe suffix on Windows](https://github.com/microsoft/vscode-python-debugger/pull/1151) | ✅ Merged |
 | **wevm/incur** | [fix(cli): clamp past-end --token-offset in truncation footer](https://github.com/wevm/incur/pull/296) | ✅ Landed (merged via #319) |
 | **AOSSIE-Org/Rein** | [refactor: isolate connection message routing](https://github.com/AOSSIE-Org/Rein/pull/413) | ✅ Merged |
-| **Graphify-Labs/graphify** | [fix(python): keep function-local imports out of package re-exports](https://github.com/Graphify-Labs/graphify/pull/5647) | 🟡 Open |
 | **ethereum/lahja** | [perf(benchmark): send pseudo-random payloads instead of zeros](https://github.com/ethereum/lahja/pull/184) | 🟡 Open |
 | **ethereum/lahja** | [feat: make Subscription a context manager](https://github.com/ethereum/lahja/pull/183) | 🟡 Open |
 | **ethereum/lahja** | [feat: add FIRE_AND_FORGET_BROADCASTING constant](https://github.com/ethereum/lahja/pull/182) | 🟡 Open |
@@ -71,7 +70,7 @@
 | **OpenZeppelin/openzeppelin-community-contracts** | [HybridProxy: handle implementations with a non-reverting fallback](https://github.com/OpenZeppelin/openzeppelin-community-contracts/pull/323) | 🟡 Open |
 | **OpenZeppelin/openzeppelin-community-contracts** | [WormholeGatewayAdapter: use the source chain as refundChain](https://github.com/OpenZeppelin/openzeppelin-community-contracts/pull/322) | 🟡 Open |
 
-<sub>6 merged · 36 total · updated automatically</sub>
+<sub>6 merged · 35 total · updated automatically</sub>
 <!-- OSS-PRS:END -->
 
 ---
