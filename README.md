@@ -40,11 +40,19 @@
 | **microsoft/vscode-python-debugger** | [Fix legacy resolver dropping .exe suffix on Windows](https://github.com/microsoft/vscode-python-debugger/pull/1151) | ✅ Merged |
 | **wevm/incur** | [fix(cli): clamp past-end --token-offset in truncation footer](https://github.com/wevm/incur/pull/296) | ✅ Landed (merged via #319) |
 | **AOSSIE-Org/Rein** | [refactor: isolate connection message routing](https://github.com/AOSSIE-Org/Rein/pull/413) | ✅ Merged |
+| **Graphify-Labs/graphify** | [fix(python): keep function-local imports out of package re-exports](https://github.com/Graphify-Labs/graphify/pull/5647) | 🟡 Open |
+| **ethereum/lahja** | [perf(benchmark): send pseudo-random payloads instead of zeros](https://github.com/ethereum/lahja/pull/184) | 🟡 Open |
+| **ethereum/lahja** | [feat: make Subscription a context manager](https://github.com/ethereum/lahja/pull/183) | 🟡 Open |
+| **ethereum/lahja** | [feat: add FIRE_AND_FORGET_BROADCASTING constant](https://github.com/ethereum/lahja/pull/182) | 🟡 Open |
+| **Lightning-AI/torchmetrics** | [Fix HausdorffDistance raising for classes absent from both preds and target (#3682)](https://github.com/Lightning-AI/torchmetrics/pull/3687) | 🟡 Open |
+| **firebase/firebase-js-sdk** | [fix(data-connect): bind WebSocket handlers to their own socket](https://github.com/firebase/firebase-js-sdk/pull/10699) | 🟡 Open |
+| **hummingbot/gateway** | [(fix) return 400 for a malformed address on Ethereum balances](https://github.com/hummingbot/gateway/pull/769) | 🟡 Open |
+| **googleapis/release-please** | [feat: allow customizing the snooze label](https://github.com/googleapis/release-please/pull/2980) | 🟡 Open |
+| **microsoft/typespec** | [feat(xml): validate XML names and namespace prefixes](https://github.com/microsoft/typespec/pull/12673) | 🟡 Open |
 | **pyth-network/pyth-crosschain** | [fix(staking): don't fail page load when publisher caps request fails](https://github.com/pyth-network/pyth-crosschain/pull/4102) | 🟡 Open |
 | **MetaMask/snaps** | [fix: Declare runtime dependencies in `dependencies`](https://github.com/MetaMask/snaps/pull/4198) | 🟡 Open |
 | **MetaMask/core** | [fix(eth-json-rpc-middleware): pass EIP-1898 object block selectors through block-cache and retry-on-empty](https://github.com/MetaMask/core/pull/11729) | 🟡 Open |
 | **near/near-api-js** | [fix: skip final sleep in exponentialBackoff after last attempt](https://github.com/near/near-api-js/pull/2068) | 🟡 Open |
-| **Graphify-Labs/graphify** | [fix(python): scope function-local imports to their function (#5421)](https://github.com/Graphify-Labs/graphify/pull/5428) | 🟡 Open |
 | **Graphify-Labs/graphify** | [test(security): add direct tests for SSRF-guarded connection classes](https://github.com/Graphify-Labs/graphify/pull/5336) | 🟡 Open |
 | **h3js/h3** | [fix(handler): don't share pending load across lazy handler requests](https://github.com/h3js/h3/pull/1668) | 🟡 Open |
 | **sveltejs/acorn-typescript** | [fix: accept contextual keywords as labels and async arrow params](https://github.com/sveltejs/acorn-typescript/pull/176) | 🟡 Open |
@@ -63,7 +71,7 @@
 | **OpenZeppelin/openzeppelin-community-contracts** | [HybridProxy: handle implementations with a non-reverting fallback](https://github.com/OpenZeppelin/openzeppelin-community-contracts/pull/323) | 🟡 Open |
 | **OpenZeppelin/openzeppelin-community-contracts** | [WormholeGatewayAdapter: use the source chain as refundChain](https://github.com/OpenZeppelin/openzeppelin-community-contracts/pull/322) | 🟡 Open |
 
-<sub>6 merged · 28 total · updated automatically</sub>
+<sub>6 merged · 36 total · updated automatically</sub>
 <!-- OSS-PRS:END -->
 
 ---
