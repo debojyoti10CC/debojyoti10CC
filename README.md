@@ -34,6 +34,7 @@
 <!-- OSS-PRS:START -->
 | Repository | Pull Request | Status |
 | :--- | :--- | :--- |
+| **Graphify-Labs/graphify** | [fix(python): keep function-local imports out of package re-exports](https://github.com/Graphify-Labs/graphify/pull/5647) | ✅ Landed (cherry-picked into v0.9.124) |
 | **AOSSIE-Org/Rein** | [fix(input): keep pinch zoom independent of invertScroll and accumulate small pinch deltas](https://github.com/AOSSIE-Org/Rein/pull/507) | ✅ Merged |
 | **vercel/workflow** | [[web-shared] Copy BigInt values as decimal strings instead of [object Object]](https://github.com/vercel/workflow/pull/5517) | ✅ Merged |
 | **Graphify-Labs/graphify** | [fix(rcfile): parse demote_docs and query_demote_docs from .graphifyrc](https://github.com/Graphify-Labs/graphify/pull/5299) | ✅ Landed (cherry-picked into v0.9.118) |
@@ -70,7 +71,7 @@
 | **OpenZeppelin/openzeppelin-community-contracts** | [HybridProxy: handle implementations with a non-reverting fallback](https://github.com/OpenZeppelin/openzeppelin-community-contracts/pull/323) | 🟡 Open |
 | **OpenZeppelin/openzeppelin-community-contracts** | [WormholeGatewayAdapter: use the source chain as refundChain](https://github.com/OpenZeppelin/openzeppelin-community-contracts/pull/322) | 🟡 Open |
 
-<sub>6 merged · 35 total · updated automatically</sub>
+<sub>7 merged · 36 total · updated automatically</sub>
 <!-- OSS-PRS:END -->
 
 ---
