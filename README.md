@@ -35,20 +35,23 @@
 | Repository | Pull Request | Status |
 | :--- | :--- | :--- |
 | **Graphify-Labs/graphify** | [fix(python): keep function-local imports out of package re-exports](https://github.com/Graphify-Labs/graphify/pull/5647) | ✅ Landed (cherry-picked into v0.9.124) |
+| **hummingbot/gateway** | [(fix) return 400 for a malformed address on Ethereum balances](https://github.com/hummingbot/gateway/pull/769) | ✅ Merged |
 | **AOSSIE-Org/Rein** | [fix(input): keep pinch zoom independent of invertScroll and accumulate small pinch deltas](https://github.com/AOSSIE-Org/Rein/pull/507) | ✅ Merged |
 | **vercel/workflow** | [[web-shared] Copy BigInt values as decimal strings instead of [object Object]](https://github.com/vercel/workflow/pull/5517) | ✅ Merged |
 | **Graphify-Labs/graphify** | [fix(rcfile): parse demote_docs and query_demote_docs from .graphifyrc](https://github.com/Graphify-Labs/graphify/pull/5299) | ✅ Landed (cherry-picked into v0.9.118) |
 | **microsoft/vscode-python-debugger** | [Fix legacy resolver dropping .exe suffix on Windows](https://github.com/microsoft/vscode-python-debugger/pull/1151) | ✅ Merged |
 | **wevm/incur** | [fix(cli): clamp past-end --token-offset in truncation footer](https://github.com/wevm/incur/pull/296) | ✅ Landed (merged via #319) |
 | **AOSSIE-Org/Rein** | [refactor: isolate connection message routing](https://github.com/AOSSIE-Org/Rein/pull/413) | ✅ Merged |
+| **awslabs/mcp** | [fix(aws-network-mcp-server): pass NextToken when paginating TGW route tables](https://github.com/awslabs/mcp/pull/5225) | 🟡 Open |
+| **slackapi/node-slack-sdk** | [fix(web-api): call fetch without binding it to the WebClient](https://github.com/slackapi/node-slack-sdk/pull/2891) | 🟡 Open |
+| **langchain-ai/langchainjs** | [fix(google-common): count thoughts tokens in streamEvents usage](https://github.com/langchain-ai/langchainjs/pull/12392) | 🟡 Open |
+| **aws-powertools/powertools-lambda-typescript** | [fix(jmespath): unescape every escaped delimiter in literals](https://github.com/aws-powertools/powertools-lambda-typescript/pull/6044) | 🟡 Open |
 | **ethereum/lahja** | [perf(benchmark): send pseudo-random payloads instead of zeros](https://github.com/ethereum/lahja/pull/184) | 🟡 Open |
 | **ethereum/lahja** | [feat: make Subscription a context manager](https://github.com/ethereum/lahja/pull/183) | 🟡 Open |
 | **ethereum/lahja** | [feat: add FIRE_AND_FORGET_BROADCASTING constant](https://github.com/ethereum/lahja/pull/182) | 🟡 Open |
 | **Lightning-AI/torchmetrics** | [Fix HausdorffDistance raising for classes absent from both preds and target (#3682)](https://github.com/Lightning-AI/torchmetrics/pull/3687) | 🟡 Open |
 | **firebase/firebase-js-sdk** | [fix(data-connect): bind WebSocket handlers to their own socket](https://github.com/firebase/firebase-js-sdk/pull/10699) | 🟡 Open |
-| **hummingbot/gateway** | [(fix) return 400 for a malformed address on Ethereum balances](https://github.com/hummingbot/gateway/pull/769) | 🟡 Open |
 | **googleapis/release-please** | [feat: allow customizing the snooze label](https://github.com/googleapis/release-please/pull/2980) | 🟡 Open |
-| **microsoft/typespec** | [feat(xml): validate XML names and namespace prefixes](https://github.com/microsoft/typespec/pull/12673) | 🟡 Open |
 | **pyth-network/pyth-crosschain** | [fix(staking): don't fail page load when publisher caps request fails](https://github.com/pyth-network/pyth-crosschain/pull/4102) | 🟡 Open |
 | **MetaMask/snaps** | [fix: Declare runtime dependencies in `dependencies`](https://github.com/MetaMask/snaps/pull/4198) | 🟡 Open |
 | **MetaMask/core** | [fix(eth-json-rpc-middleware): pass EIP-1898 object block selectors through block-cache and retry-on-empty](https://github.com/MetaMask/core/pull/11729) | 🟡 Open |
@@ -70,8 +73,9 @@
 | **Uniswap/sdks** | [fix(uniswapx-sdk): make the package loadable from Node ESM](https://github.com/Uniswap/sdks/pull/791) | 🟡 Open |
 | **OpenZeppelin/openzeppelin-community-contracts** | [HybridProxy: handle implementations with a non-reverting fallback](https://github.com/OpenZeppelin/openzeppelin-community-contracts/pull/323) | 🟡 Open |
 | **OpenZeppelin/openzeppelin-community-contracts** | [WormholeGatewayAdapter: use the source chain as refundChain](https://github.com/OpenZeppelin/openzeppelin-community-contracts/pull/322) | 🟡 Open |
+| **microsoft/typespec** | [feat(xml): validate XML names and namespace prefixes](https://github.com/microsoft/typespec/pull/12673) | 📝 Draft |
 
-<sub>7 merged · 36 total · updated automatically</sub>
+<sub>8 merged · 40 total · updated automatically</sub>
 <!-- OSS-PRS:END -->
 
 ---
