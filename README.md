@@ -34,6 +34,7 @@
 <!-- OSS-PRS:START -->
 | Repository | Pull Request | Status |
 | :--- | :--- | :--- |
+| **slackapi/node-slack-sdk** | [fix(web-api): call fetch without binding it to the WebClient](https://github.com/slackapi/node-slack-sdk/pull/2891) | ✅ Merged |
 | **Graphify-Labs/graphify** | [fix(python): keep function-local imports out of package re-exports](https://github.com/Graphify-Labs/graphify/pull/5647) | ✅ Landed (cherry-picked into v0.9.124) |
 | **hummingbot/gateway** | [(fix) return 400 for a malformed address on Ethereum balances](https://github.com/hummingbot/gateway/pull/769) | ✅ Merged |
 | **AOSSIE-Org/Rein** | [fix(input): keep pinch zoom independent of invertScroll and accumulate small pinch deltas](https://github.com/AOSSIE-Org/Rein/pull/507) | ✅ Merged |
@@ -43,7 +44,6 @@
 | **wevm/incur** | [fix(cli): clamp past-end --token-offset in truncation footer](https://github.com/wevm/incur/pull/296) | ✅ Landed (merged via #319) |
 | **AOSSIE-Org/Rein** | [refactor: isolate connection message routing](https://github.com/AOSSIE-Org/Rein/pull/413) | ✅ Merged |
 | **awslabs/mcp** | [fix(aws-network-mcp-server): pass NextToken when paginating TGW route tables](https://github.com/awslabs/mcp/pull/5225) | 🟡 Open |
-| **slackapi/node-slack-sdk** | [fix(web-api): call fetch without binding it to the WebClient](https://github.com/slackapi/node-slack-sdk/pull/2891) | 🟡 Open |
 | **langchain-ai/langchainjs** | [fix(google-common): count thoughts tokens in streamEvents usage](https://github.com/langchain-ai/langchainjs/pull/12392) | 🟡 Open |
 | **aws-powertools/powertools-lambda-typescript** | [fix(jmespath): unescape every escaped delimiter in literals](https://github.com/aws-powertools/powertools-lambda-typescript/pull/6044) | 🟡 Open |
 | **ethereum/lahja** | [perf(benchmark): send pseudo-random payloads instead of zeros](https://github.com/ethereum/lahja/pull/184) | 🟡 Open |
@@ -75,7 +75,7 @@
 | **OpenZeppelin/openzeppelin-community-contracts** | [WormholeGatewayAdapter: use the source chain as refundChain](https://github.com/OpenZeppelin/openzeppelin-community-contracts/pull/322) | 🟡 Open |
 | **microsoft/typespec** | [feat(xml): validate XML names and namespace prefixes](https://github.com/microsoft/typespec/pull/12673) | 📝 Draft |
 
-<sub>8 merged · 40 total · updated automatically</sub>
+<sub>9 merged · 40 total · updated automatically</sub>
 <!-- OSS-PRS:END -->
 
 ---
