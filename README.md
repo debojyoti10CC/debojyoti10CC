@@ -80,34 +80,23 @@
 
 ---
 
-###  Technologies & Skills
-| Category | Skills & Tools |
-| :--- | :--- |
-| **Languages** | Python, C++, C, JavaScript, SQL |
-| **Frameworks & DB** | React, Next.js, MongoDB |
-| **Web3** | Stellar, Algorand, x402, Freighter, Metamask, Core Wallet |
-| **AI/ML & Data** | MCP, Jupyter Notebook, Google Colab, Matlab, Power BI |
-| **Cloud & DevOps** | Docker, Google Cloud, Firebase |
-| **Robotics/IoT** | Raspberry Pi, Arduino |
-| **Version Control** | Git, GitHub |
+🧰 Tech Stack
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="C++" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="Next.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="MongoDB" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="30" alt="Google Cloud" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="30" alt="Firebase" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="30" alt="Jupyter" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="30" alt="MATLAB" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="30" alt="Arduino" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" height="30" alt="Raspberry Pi" />
-</div>
+<p align="center"><b>Languages & Frameworks</b></p> <p align="center">   <img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts,react,nextjs,nodejs,java&perline=9" /> </p>
 
----
+<p align="center"><b>AI, Data & Infrastructure</b></p> <p align="center">   <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,docker,firebase,gcp,aws,mongodb,postgres,git&perline=9" /> </p>
+
+<p align="center"><b>Blockchain & Web3</b></p> <p align="center">   <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white" />   <img src="https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white" />   <img src="https://img.shields.io/badge/Stellar-0D1117?style=flat-square&logo=stellar&logoColor=white" />   <img src="https://img.shields.io/badge/Algorand-000000?style=flat-square&logo=algorand&logoColor=white" />   <img src="https://img.shields.io/badge/Avalanche-E84142?style=flat-square&logo=avalanche&logoColor=white" />   <img src="https://img.shields.io/badge/x402-512DA8?style=flat-square" /> </p>
+
+<p align="center"><b>Hardware & Robotics</b></p> <p align="center">   <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux,matlab&perline=4" /> </p>
+
+📈 GitHub Activity
+
+
+
+<p align="center">   <img width="85%" src="https://streak-stats.demolab.com/?user=debojyoti10CC&theme=dark&hide_border=true&background=0D1117&ring=00D4AA&fire=8957E5&currStreakLabel=00D4AA" /> </p>
+
+
 
 ### 🏆 Achievements & Leadership
 * **Hackathons Success:**
