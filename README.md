@@ -42,6 +42,7 @@
 | **Graphify-Labs/graphify** | [fix(rcfile): parse demote_docs and query_demote_docs from .graphifyrc](https://github.com/Graphify-Labs/graphify/pull/5299) | ✅ Landed (cherry-picked into v0.9.118) |
 | **microsoft/vscode-python-debugger** | [Fix legacy resolver dropping .exe suffix on Windows](https://github.com/microsoft/vscode-python-debugger/pull/1151) | ✅ Merged |
 | **wevm/incur** | [fix(cli): clamp past-end --token-offset in truncation footer](https://github.com/wevm/incur/pull/296) | ✅ Landed (merged via #319) |
+| **solana-foundation/pay** | [fix(pay): emit index.d.cts so CommonJS consumers resolve types](https://github.com/solana-foundation/pay/pull/548) | ✅ Merged |
 | **AOSSIE-Org/Rein** | [refactor: isolate connection message routing](https://github.com/AOSSIE-Org/Rein/pull/413) | ✅ Merged |
 | **awslabs/mcp** | [fix(aws-network-mcp-server): pass NextToken when paginating TGW route tables](https://github.com/awslabs/mcp/pull/5225) | 🟡 Open |
 | **langchain-ai/langchainjs** | [fix(google-common): count thoughts tokens in streamEvents usage](https://github.com/langchain-ai/langchainjs/pull/12392) | 🟡 Open |
@@ -67,7 +68,6 @@
 | **bitcoindevkit/bdk** | [fix(esplora): stop full_scan at stop_gap with parallel requests](https://github.com/bitcoindevkit/bdk/pull/2472) | 🟡 Open |
 | **wormhole-foundation/wormhole-sdk-ts** | [fix(connect): reject expired quotes in AutomaticPorticoRoute.initiate](https://github.com/wormhole-foundation/wormhole-sdk-ts/pull/1055) | 🟡 Open |
 | **solana-foundation/pay** | [fix(gate): advertise the request URL as x402 resource.url](https://github.com/solana-foundation/pay/pull/549) | 🟡 Open |
-| **solana-foundation/pay** | [fix(pay): emit index.d.cts so CommonJS consumers resolve types](https://github.com/solana-foundation/pay/pull/548) | 🟡 Open |
 | **wevm/vocs** | [fix: skip badge text in heading slugs and Markdown output](https://github.com/wevm/vocs/pull/707) | 🟡 Open |
 | **wevm/vocs** | [fix: only emit &lt;base&gt; tag when head.base is set](https://github.com/wevm/vocs/pull/706) | 🟡 Open |
 | **Uniswap/sdks** | [fix(uniswapx-sdk): make the package loadable from Node ESM](https://github.com/Uniswap/sdks/pull/791) | 🟡 Open |
@@ -75,7 +75,7 @@
 | **OpenZeppelin/openzeppelin-community-contracts** | [WormholeGatewayAdapter: use the source chain as refundChain](https://github.com/OpenZeppelin/openzeppelin-community-contracts/pull/322) | 🟡 Open |
 | **microsoft/typespec** | [feat(xml): validate XML names and namespace prefixes](https://github.com/microsoft/typespec/pull/12673) | 📝 Draft |
 
-<sub>9 merged · 40 total · updated automatically</sub>
+<sub>10 merged · 40 total · updated automatically</sub>
 <!-- OSS-PRS:END -->
 
 ---
