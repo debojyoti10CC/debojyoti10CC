@@ -49,33 +49,8 @@
 | **aws-powertools/powertools-lambda-typescript** | [fix(jmespath): unescape every escaped delimiter in literals](https://github.com/aws-powertools/powertools-lambda-typescript/pull/6044) | 🟡 Open |
 | **ethereum/lahja** | [perf(benchmark): send pseudo-random payloads instead of zeros](https://github.com/ethereum/lahja/pull/184) | 🟡 Open |
 | **ethereum/lahja** | [feat: make Subscription a context manager](https://github.com/ethereum/lahja/pull/183) | 🟡 Open |
-| **ethereum/lahja** | [feat: add FIRE_AND_FORGET_BROADCASTING constant](https://github.com/ethereum/lahja/pull/182) | 🟡 Open |
-| **Lightning-AI/torchmetrics** | [Fix HausdorffDistance raising for classes absent from both preds and target (#3682)](https://github.com/Lightning-AI/torchmetrics/pull/3687) | 🟡 Open |
-| **firebase/firebase-js-sdk** | [fix(data-connect): bind WebSocket handlers to their own socket](https://github.com/firebase/firebase-js-sdk/pull/10699) | 🟡 Open |
-| **googleapis/release-please** | [feat: allow customizing the snooze label](https://github.com/googleapis/release-please/pull/2980) | 🟡 Open |
-| **pyth-network/pyth-crosschain** | [fix(staking): don't fail page load when publisher caps request fails](https://github.com/pyth-network/pyth-crosschain/pull/4102) | 🟡 Open |
-| **MetaMask/snaps** | [fix: Declare runtime dependencies in `dependencies`](https://github.com/MetaMask/snaps/pull/4198) | 🟡 Open |
-| **MetaMask/core** | [fix(eth-json-rpc-middleware): pass EIP-1898 object block selectors through block-cache and retry-on-empty](https://github.com/MetaMask/core/pull/11729) | 🟡 Open |
-| **near/near-api-js** | [fix: skip final sleep in exponentialBackoff after last attempt](https://github.com/near/near-api-js/pull/2068) | 🟡 Open |
-| **Graphify-Labs/graphify** | [test(security): add direct tests for SSRF-guarded connection classes](https://github.com/Graphify-Labs/graphify/pull/5336) | 🟡 Open |
-| **h3js/h3** | [fix(handler): don't share pending load across lazy handler requests](https://github.com/h3js/h3/pull/1668) | 🟡 Open |
-| **sveltejs/acorn-typescript** | [fix: accept contextual keywords as labels and async arrow params](https://github.com/sveltejs/acorn-typescript/pull/176) | 🟡 Open |
-| **unjs/unstorage** | [fix(cloudflare-r2-binding): paginate list and batch delete past 1000 objects](https://github.com/unjs/unstorage/pull/881) | 🟡 Open |
-| **Shopify/hydrogen** | [fix(hydrogen): refresh a stale cache entry once per key while a refresh is in flight](https://github.com/Shopify/hydrogen/pull/4389) | 🟡 Open |
-| **sveltejs/eslint-plugin-svelte** | [fix(no-top-level-browser-globals): recognize aliased and destructured browser guards](https://github.com/sveltejs/eslint-plugin-svelte/pull/1736) | 🟡 Open |
-| **Graphify-Labs/graphify** | [feat(serve): add MCP tool annotations and server instructions](https://github.com/Graphify-Labs/graphify/pull/5300) | 🟡 Open |
-| **bitcoindevkit/bdk-sp** | [fix(send): enforce BIP352 K_MAX per-scan-key recipient limit](https://github.com/bitcoindevkit/bdk-sp/pull/80) | 🟡 Open |
-| **bitcoindevkit/bdk** | [fix(esplora): stop full_scan at stop_gap with parallel requests](https://github.com/bitcoindevkit/bdk/pull/2472) | 🟡 Open |
-| **wormhole-foundation/wormhole-sdk-ts** | [fix(connect): reject expired quotes in AutomaticPorticoRoute.initiate](https://github.com/wormhole-foundation/wormhole-sdk-ts/pull/1055) | 🟡 Open |
-| **solana-foundation/pay** | [fix(gate): advertise the request URL as x402 resource.url](https://github.com/solana-foundation/pay/pull/549) | 🟡 Open |
-| **wevm/vocs** | [fix: skip badge text in heading slugs and Markdown output](https://github.com/wevm/vocs/pull/707) | 🟡 Open |
-| **wevm/vocs** | [fix: only emit &lt;base&gt; tag when head.base is set](https://github.com/wevm/vocs/pull/706) | 🟡 Open |
-| **Uniswap/sdks** | [fix(uniswapx-sdk): make the package loadable from Node ESM](https://github.com/Uniswap/sdks/pull/791) | 🟡 Open |
-| **OpenZeppelin/openzeppelin-community-contracts** | [HybridProxy: handle implementations with a non-reverting fallback](https://github.com/OpenZeppelin/openzeppelin-community-contracts/pull/323) | 🟡 Open |
-| **OpenZeppelin/openzeppelin-community-contracts** | [WormholeGatewayAdapter: use the source chain as refundChain](https://github.com/OpenZeppelin/openzeppelin-community-contracts/pull/322) | 🟡 Open |
-| **microsoft/typespec** | [feat(xml): validate XML names and namespace prefixes](https://github.com/microsoft/typespec/pull/12673) | 📝 Draft |
 
-<sub>10 merged · 40 total · updated automatically</sub>
+<sub>10 merged · 15 total · updated automatically</sub>
 <!-- OSS-PRS:END -->
 
 ---

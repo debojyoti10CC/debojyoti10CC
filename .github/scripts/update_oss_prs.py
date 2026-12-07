@@ -35,6 +35,8 @@ LANDED = dict(
     if "=" in item
 )
 SKIP_REPO = re.compile(os.environ.get("SKIP_REPO_REGEX", r"hacktober|hactober|pull-a-thon"), re.I)
+# Maximum table rows. Merged and landed rows are always kept, even past this.
+MAX_ROWS = int(os.environ.get("MAX_ROWS", "15"))
 START, END = "<!-- OSS-PRS:START -->", "<!-- OSS-PRS:END -->"
 
 
@@ -100,6 +102,10 @@ def build_table() -> str:
     # Merged first, then open, then drafts; newest first within each group.
     rows.sort(key=lambda r: r[1], reverse=True)
     rows.sort(key=lambda r: r[0])
+    # Keep every merged or landed row; fill the rest of the table with open and draft rows.
+    merged_rows = [r for r in rows if r[0] == 0]
+    other_rows = [r for r in rows if r[0] != 0][: max(0, MAX_ROWS - len(merged_rows))]
+    rows = merged_rows + other_rows
     lines = ["| Repository | Pull Request | Status |", "| :--- | :--- | :--- |"]
     for _, _, repo, title, url, status in rows:
         lines.append(f"| **{repo}** | [{cell(title)}]({url}) | {status} |")
