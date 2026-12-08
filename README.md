@@ -44,11 +44,11 @@
 | **wevm/incur** | [fix(cli): clamp past-end --token-offset in truncation footer](https://github.com/wevm/incur/pull/296) | ✅ Landed (merged via #319) |
 | **solana-foundation/pay** | [fix(pay): emit index.d.cts so CommonJS consumers resolve types](https://github.com/solana-foundation/pay/pull/548) | ✅ Merged |
 | **AOSSIE-Org/Rein** | [refactor: isolate connection message routing](https://github.com/AOSSIE-Org/Rein/pull/413) | ✅ Merged |
+| **codex-team/editor.js** | [fix(flipper): remove keydown listener with the capture flag it was added with](https://github.com/codex-team/editor.js/pull/3090) | 🟡 Open |
 | **awslabs/mcp** | [fix(aws-network-mcp-server): pass NextToken when paginating TGW route tables](https://github.com/awslabs/mcp/pull/5225) | 🟡 Open |
 | **langchain-ai/langchainjs** | [fix(google-common): count thoughts tokens in streamEvents usage](https://github.com/langchain-ai/langchainjs/pull/12392) | 🟡 Open |
 | **aws-powertools/powertools-lambda-typescript** | [fix(jmespath): unescape every escaped delimiter in literals](https://github.com/aws-powertools/powertools-lambda-typescript/pull/6044) | 🟡 Open |
 | **ethereum/lahja** | [perf(benchmark): send pseudo-random payloads instead of zeros](https://github.com/ethereum/lahja/pull/184) | 🟡 Open |
-| **ethereum/lahja** | [feat: make Subscription a context manager](https://github.com/ethereum/lahja/pull/183) | 🟡 Open |
 
 <sub>10 merged · 15 total · updated automatically</sub>
 <!-- OSS-PRS:END -->
