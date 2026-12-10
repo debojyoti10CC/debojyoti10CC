@@ -43,6 +43,17 @@ FIXED_MERGED_PATH = os.environ.get(
     "FIXED_MERGED_PATH",
     os.path.join(os.path.dirname(os.path.abspath(__file__)), "oss_merged.json"),
 )
+# PRs that skip the MIN_STARS filter, for repositories under the star threshold. Each run reads
+# their state from the API: merged ones join the fixed rows, open ones join the open rows.
+PINNED_PRS = [
+    url.strip()
+    for url in os.environ.get(
+        "PINNED_PRS",
+        "https://github.com/hydra-db/hydradb-claude-code/pull/31,"
+        "https://github.com/hydra-db/hydradb-claude-code/pull/32",
+    ).split(",")
+    if url.strip()
+]
 START, END = "<!-- OSS-PRS:START -->", "<!-- OSS-PRS:END -->"
 
 
@@ -83,6 +94,22 @@ def cell(text: str) -> str:
     return html.escape(text, quote=False).replace("|", r"\|")
 
 
+def pinned_rows() -> list[tuple]:
+    out = []
+    for url in PINNED_PRS:
+        match = re.match(r"https://github\.com/([^/]+/[^/]+)/pull/(\d+)", url)
+        if not match:
+            continue
+        repo, number = match.group(1), match.group(2)
+        pr = api(f"https://api.github.com/repos/{repo}/pulls/{number}")
+        if pr.get("merged_at"):
+            out.append((0, pr["merged_at"], repo, pr["title"], pr["html_url"], "✅ Merged"))
+        elif pr.get("state") == "open":
+            status, order = ("📝 Draft", 2) if pr.get("draft") else ("🟡 Open", 1)
+            out.append((order, pr["created_at"], repo, pr["title"], pr["html_url"], status))
+    return out
+
+
 def build_table() -> str:
     prs = search(f"is:pr author:{USER} -user:{USER}")
     rows = []
@@ -108,10 +135,15 @@ def build_table() -> str:
     # Merged and landed rows are fixed: they come from FIXED_MERGED_PATH, not from the API, so they
     # never change between runs. Only open and draft rows are refreshed.
     rows = [r for r in rows if r[0] != 0]
+    pinned = pinned_rows()
     fixed = [
         (0, "", item["repo"], item["title"], item["url"], item["status"])
         for item in json.loads(pathlib.Path(FIXED_MERGED_PATH).read_text(encoding="utf-8"))
     ]
+    seen = {row[4] for row in fixed}
+    fixed += [row for row in pinned if row[0] == 0 and row[4] not in seen]
+    seen_open = {row[4] for row in rows}
+    rows += [row for row in pinned if row[0] != 0 and row[4] not in seen_open]
     # Merged first, then open, then drafts; newest first within each group.
     rows.sort(key=lambda r: r[1], reverse=True)
     rows.sort(key=lambda r: r[0])
