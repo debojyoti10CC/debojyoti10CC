@@ -1,5 +1,17 @@
 [
   {
+    "repo": "slackapi/node-slack-sdk",
+    "title": "fix(web-api): call fetch without binding it to the WebClient",
+    "url": "https://github.com/slackapi/node-slack-sdk/pull/2891",
+    "status": "✅ Merged"
+  },
+  {
+    "repo": "Graphify-Labs/graphify",
+    "title": "fix(python): keep function-local imports out of package re-exports",
+    "url": "https://github.com/Graphify-Labs/graphify/pull/5647",
+    "status": "✅ Landed (cherry-picked into v0.9.124)"
+  },
+  {
     "repo": "hummingbot/gateway",
     "title": "(fix) return 400 for a malformed address on Ethereum balances",
     "url": "https://github.com/hummingbot/gateway/pull/769",
@@ -9,6 +21,24 @@
     "repo": "AOSSIE-Org/Rein",
     "title": "fix(input): keep pinch zoom independent of invertScroll and accumulate small pinch deltas",
     "url": "https://github.com/AOSSIE-Org/Rein/pull/507",
+    "status": "✅ Merged"
+  },
+  {
+    "repo": "vercel/workflow",
+    "title": "[web-shared] Copy BigInt values as decimal strings instead of [object Object]",
+    "url": "https://github.com/vercel/workflow/pull/5517",
+    "status": "✅ Merged"
+  },
+  {
+    "repo": "Graphify-Labs/graphify",
+    "title": "fix(rcfile): parse demote_docs and query_demote_docs from .graphifyrc",
+    "url": "https://github.com/Graphify-Labs/graphify/pull/5299",
+    "status": "✅ Landed (cherry-picked into v0.9.118)"
+  },
+  {
+    "repo": "microsoft/vscode-python-debugger",
+    "title": "Fix legacy resolver dropping .exe suffix on Windows",
+    "url": "https://github.com/microsoft/vscode-python-debugger/pull/1151",
     "status": "✅ Merged"
   },
   {
