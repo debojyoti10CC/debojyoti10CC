@@ -1,0 +1,32 @@
+[
+  {
+    "repo": "hummingbot/gateway",
+    "title": "(fix) return 400 for a malformed address on Ethereum balances",
+    "url": "https://github.com/hummingbot/gateway/pull/769",
+    "status": "✅ Merged"
+  },
+  {
+    "repo": "AOSSIE-Org/Rein",
+    "title": "fix(input): keep pinch zoom independent of invertScroll and accumulate small pinch deltas",
+    "url": "https://github.com/AOSSIE-Org/Rein/pull/507",
+    "status": "✅ Merged"
+  },
+  {
+    "repo": "wevm/incur",
+    "title": "fix(cli): clamp past-end --token-offset in truncation footer",
+    "url": "https://github.com/wevm/incur/pull/296",
+    "status": "✅ Landed (merged via #319)"
+  },
+  {
+    "repo": "solana-foundation/pay",
+    "title": "fix(pay): emit index.d.cts so CommonJS consumers resolve types",
+    "url": "https://github.com/solana-foundation/pay/pull/548",
+    "status": "✅ Merged"
+  },
+  {
+    "repo": "AOSSIE-Org/Rein",
+    "title": "refactor: isolate connection message routing",
+    "url": "https://github.com/AOSSIE-Org/Rein/pull/413",
+    "status": "✅ Merged"
+  }
+]

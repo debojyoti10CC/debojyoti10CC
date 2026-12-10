@@ -10,6 +10,7 @@ from __future__ import annotations
 import html
 import json
 import os
+import pathlib
 import re
 import sys
 import urllib.error
@@ -37,6 +38,11 @@ LANDED = dict(
 SKIP_REPO = re.compile(os.environ.get("SKIP_REPO_REGEX", r"hacktober|hactober|pull-a-thon"), re.I)
 # Maximum table rows. Merged and landed rows are always kept, even past this.
 MAX_ROWS = int(os.environ.get("MAX_ROWS", "15"))
+# Merged and landed rows that never change between runs.
+FIXED_MERGED_PATH = os.environ.get(
+    "FIXED_MERGED_PATH",
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "oss_merged.json"),
+)
 START, END = "<!-- OSS-PRS:START -->", "<!-- OSS-PRS:END -->"
 
 
@@ -99,13 +105,19 @@ def build_table() -> str:
         else:
             status, order = "🟡 Open", 1
         rows.append((order, pr["created_at"], repo, pr["title"], pr["html_url"], status))
+    # Merged and landed rows are fixed: they come from FIXED_MERGED_PATH, not from the API, so they
+    # never change between runs. Only open and draft rows are refreshed.
+    rows = [r for r in rows if r[0] != 0]
+    fixed = [
+        (0, "", item["repo"], item["title"], item["url"], item["status"])
+        for item in json.loads(pathlib.Path(FIXED_MERGED_PATH).read_text(encoding="utf-8"))
+    ]
     # Merged first, then open, then drafts; newest first within each group.
     rows.sort(key=lambda r: r[1], reverse=True)
     rows.sort(key=lambda r: r[0])
-    # Keep every merged or landed row; fill the rest of the table with open and draft rows.
-    merged_rows = [r for r in rows if r[0] == 0]
-    other_rows = [r for r in rows if r[0] != 0][: max(0, MAX_ROWS - len(merged_rows))]
-    rows = merged_rows + other_rows
+    # Fill the rest of the table with open and draft rows.
+    other_rows = rows[: max(0, MAX_ROWS - len(fixed))]
+    rows = fixed + other_rows
     lines = ["| Repository | Pull Request | Status |", "| :--- | :--- | :--- |"]
     for _, _, repo, title, url, status in rows:
         lines.append(f"| **{repo}** | [{cell(title)}]({url}) | {status} |")

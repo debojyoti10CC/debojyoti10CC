@@ -39,16 +39,16 @@
 | **wevm/incur** | [fix(cli): clamp past-end --token-offset in truncation footer](https://github.com/wevm/incur/pull/296) | ✅ Landed (merged via #319) |
 | **solana-foundation/pay** | [fix(pay): emit index.d.cts so CommonJS consumers resolve types](https://github.com/solana-foundation/pay/pull/548) | ✅ Merged |
 | **AOSSIE-Org/Rein** | [refactor: isolate connection message routing](https://github.com/AOSSIE-Org/Rein/pull/413) | ✅ Merged |
+| **codex-team/editor.js** | [fix(flipper): remove keydown listener with the capture flag it was added with](https://github.com/codex-team/editor.js/pull/3090) | 🟡 Open |
 | **awslabs/mcp** | [fix(aws-network-mcp-server): pass NextToken when paginating TGW route tables](https://github.com/awslabs/mcp/pull/5225) | 🟡 Open |
 | **langchain-ai/langchainjs** | [fix(google-common): count thoughts tokens in streamEvents usage](https://github.com/langchain-ai/langchainjs/pull/12392) | 🟡 Open |
+| **aws-powertools/powertools-lambda-typescript** | [fix(jmespath): unescape every escaped delimiter in literals](https://github.com/aws-powertools/powertools-lambda-typescript/pull/6044) | 🟡 Open |
+| **ethereum/lahja** | [perf(benchmark): send pseudo-random payloads instead of zeros](https://github.com/ethereum/lahja/pull/184) | 🟡 Open |
+| **ethereum/lahja** | [feat: make Subscription a context manager](https://github.com/ethereum/lahja/pull/183) | 🟡 Open |
+| **ethereum/lahja** | [feat: add FIRE_AND_FORGET_BROADCASTING constant](https://github.com/ethereum/lahja/pull/182) | 🟡 Open |
 | **Lightning-AI/torchmetrics** | [Fix HausdorffDistance raising for classes absent from both preds and target (#3682)](https://github.com/Lightning-AI/torchmetrics/pull/3687) | 🟡 Open |
 | **firebase/firebase-js-sdk** | [fix(data-connect): bind WebSocket handlers to their own socket](https://github.com/firebase/firebase-js-sdk/pull/10699) | 🟡 Open |
 | **googleapis/release-please** | [feat: allow customizing the snooze label](https://github.com/googleapis/release-please/pull/2980) | 🟡 Open |
-| **pyth-network/pyth-crosschain** | [fix(staking): don't fail page load when publisher caps request fails](https://github.com/pyth-network/pyth-crosschain/pull/4102) | 🟡 Open |
-| **MetaMask/snaps** | [fix: Declare runtime dependencies in `dependencies`](https://github.com/MetaMask/snaps/pull/4198) | 🟡 Open |
-| **MetaMask/core** | [fix(eth-json-rpc-middleware): pass EIP-1898 object block selectors through block-cache and retry-on-empty](https://github.com/MetaMask/core/pull/11729) | 🟡 Open |
-| **sveltejs/acorn-typescript** | [fix: accept contextual keywords as labels and async arrow params](https://github.com/sveltejs/acorn-typescript/pull/176) | 🟡 Open |
-| **Shopify/hydrogen** | [fix(hydrogen): refresh a stale cache entry once per key while a refresh is in flight](https://github.com/Shopify/hydrogen/pull/4389) | 🟡 Open |
 
 <sub>5 merged · 15 total · updated automatically</sub>
 <!-- OSS-PRS:END -->
