@@ -48,7 +48,7 @@
 | **codex-team/editor.js** | [fix(flipper): remove keydown listener with the capture flag it was added with](https://github.com/codex-team/editor.js/pull/3090) | 🟡 Open |
 | **hydra-db/hydradb-claude-code** | [fix(sync): compare resolved paths for files in a symlinked workspace](https://github.com/hydra-db/hydradb-claude-code/pull/32) | 🟡 Open |
 | **awslabs/mcp** | [fix(aws-network-mcp-server): pass NextToken when paginating TGW route tables](https://github.com/awslabs/mcp/pull/5225) | 🟡 Open |
-| **langchain-ai/langchainjs** | [fix(google-common): count thoughts tokens in streamEvents usage](https://github.com/langchain-ai/langchainjs/pull/12392) | 🟡 Open |
+| **aws-powertools/powertools-lambda-typescript** | [fix(jmespath): unescape every escaped delimiter in literals](https://github.com/aws-powertools/powertools-lambda-typescript/pull/6044) | 🟡 Open |
 
 <sub>11 merged · 15 total · updated automatically</sub>
 <!-- OSS-PRS:END -->
