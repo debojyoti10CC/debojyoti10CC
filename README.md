@@ -45,10 +45,10 @@
 | **solana-foundation/pay** | [fix(pay): emit index.d.cts so CommonJS consumers resolve types](https://github.com/solana-foundation/pay/pull/548) | ✅ Merged |
 | **AOSSIE-Org/Rein** | [refactor: isolate connection message routing](https://github.com/AOSSIE-Org/Rein/pull/413) | ✅ Merged |
 | **hydra-db/hydradb-claude-code** | [fix(bootstrap): quote a config path with a single quote on bash 3.2](https://github.com/hydra-db/hydradb-claude-code/pull/31) | ✅ Merged |
-| **hydra-db/selfgraph** | [Keep the s of singulars in -us, -is and -as and match their -es plurals](https://github.com/hydra-db/selfgraph/pull/1588) | 🟡 Open |
-| **hydra-db/selfgraph** | [Keep Spring routes whose mapping sets no path or lists its paths](https://github.com/hydra-db/selfgraph/pull/1581) | 🟡 Open |
-| **hydra-db/selfgraph** | [Write patterned path parameters as {name} slots](https://github.com/hydra-db/selfgraph/pull/1579) | 🟡 Open |
-| **hydra-db/selfgraph** | [Read net/http method constants in a Go route's Methods](https://github.com/hydra-db/selfgraph/pull/1578) | 🟡 Open |
+| **hydra-db/hydradb-claude-code** | [fix(sync): compare resolved paths for files in a symlinked workspace](https://github.com/hydra-db/hydradb-claude-code/pull/32) | 🟡 Open |
+| **awslabs/mcp** | [fix(aws-network-mcp-server): pass NextToken when paginating TGW route tables](https://github.com/awslabs/mcp/pull/5225) | 🟡 Open |
+| **ethereum/lahja** | [perf(benchmark): send pseudo-random payloads instead of zeros](https://github.com/ethereum/lahja/pull/184) | 🟡 Open |
+| **ethereum/lahja** | [feat: make Subscription a context manager](https://github.com/ethereum/lahja/pull/183) | 🟡 Open |
 
 <sub>11 merged · 15 total · updated automatically</sub>
 <!-- OSS-PRS:END -->
