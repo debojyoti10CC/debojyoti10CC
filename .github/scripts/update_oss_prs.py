@@ -37,7 +37,7 @@ LANDED = dict(
 )
 SKIP_REPO = re.compile(os.environ.get("SKIP_REPO_REGEX", r"hacktober|hactober|pull-a-thon"), re.I)
 # Maximum table rows. Merged and landed rows are always kept, even past this.
-MAX_ROWS = int(os.environ.get("MAX_ROWS", "15"))
+MAX_ROWS = int(os.environ.get("MAX_ROWS", "60"))
 # Merged and landed rows that never change between runs.
 FIXED_MERGED_PATH = os.environ.get(
     "FIXED_MERGED_PATH",
@@ -50,7 +50,11 @@ PINNED_PRS = [
     for url in os.environ.get(
         "PINNED_PRS",
         "https://github.com/hydra-db/hydradb-claude-code/pull/31,"
-        "https://github.com/hydra-db/hydradb-claude-code/pull/32",
+        "https://github.com/hydra-db/hydradb-claude-code/pull/32,"
+        "https://github.com/hydra-db/selfgraph/pull/1398,"
+        "https://github.com/hydra-db/selfgraph/pull/1399,"
+        "https://github.com/bitcoindevkit/bdk-sp/pull/80,"
+        "https://github.com/bitcoindevkit/bdk/pull/2472",
     ).split(",")
     if url.strip()
 ]
