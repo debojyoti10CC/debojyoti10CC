@@ -49,7 +49,6 @@
 | **hydra-db/selfgraph** | [Skip a UTF-8 byte order mark at the start of ignore files](https://github.com/hydra-db/selfgraph/pull/1399) | ✅ Merged |
 | **bitcoindevkit/bdk-sp** | [fix(send): enforce BIP352 K_MAX per-scan-key recipient limit](https://github.com/bitcoindevkit/bdk-sp/pull/80) | ✅ Merged |
 | **hydra-db/hydradb-claude-code** | [fix(sync): compare resolved paths for files in a symlinked workspace](https://github.com/hydra-db/hydradb-claude-code/pull/32) | 🟡 Open |
-| **awslabs/mcp** | [fix(aws-network-mcp-server): pass NextToken when paginating TGW route tables](https://github.com/awslabs/mcp/pull/5225) | 🟡 Open |
 | **ethereum/lahja** | [perf(benchmark): send pseudo-random payloads instead of zeros](https://github.com/ethereum/lahja/pull/184) | 🟡 Open |
 | **ethereum/lahja** | [feat: make Subscription a context manager](https://github.com/ethereum/lahja/pull/183) | 🟡 Open |
 | **ethereum/lahja** | [feat: add FIRE_AND_FORGET_BROADCASTING constant](https://github.com/ethereum/lahja/pull/182) | 🟡 Open |
@@ -75,7 +74,7 @@
 | **OpenZeppelin/openzeppelin-community-contracts** | [WormholeGatewayAdapter: use the source chain as refundChain](https://github.com/OpenZeppelin/openzeppelin-community-contracts/pull/322) | 🟡 Open |
 | **microsoft/typespec** | [feat(xml): validate XML names and namespace prefixes](https://github.com/microsoft/typespec/pull/12673) | 📝 Draft |
 
-<sub>14 merged · 40 total · updated automatically</sub>
+<sub>14 merged · 39 total · updated automatically</sub>
 <!-- OSS-PRS:END -->
 
 ---
